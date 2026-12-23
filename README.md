@@ -4,7 +4,7 @@
 
 [Open the live demo](https://rbbtz.github.io/answer-grader-check/)
 
-![Results page showing that a similarity grader passed 15 of 18 answers that got a fact wrong](docs/screenshot.png)
+![Five blue exam books, each showing a grader and the grade it earned](docs/screenshot.png)
 
 ---
 
@@ -13,6 +13,21 @@
 Teams building AI assistants often score answers automatically, then use the score to decide what ships. A grader that cannot spot a wrong answer turns that decision into a guess.
 
 I tested five graders on answers already known to be right or wrong. The setting is a visitor desk at a fictional museum, with [a one-page guide](data/policy.txt) of hours, prices and rules. Because the museum does not exist, no model could have learned the answers in training.
+
+## What it does
+
+| Feature | Why it is there |
+|---|---|
+| Grade six answers yourself first | A person who has just made the same choices understands the results |
+| Say how costly a leak is | A wrong medical answer and a wrong gift shop answer deserve different cutoffs |
+| Best cutoff for each grader | Finds the lowest cost on these answers and warns that new ones will do slightly worse |
+| Two graders must agree | Shows what a second opinion catches and what it costs in good answers |
+| Mistakes only | Goes straight to the answers worth reading |
+| Download the marks | Every verdict in one file, for another tool |
+
+## How the design works
+
+The graders are taking an exam, so the page is one. Each grader has a blue answer book with a grade on it. Marks are in red pen. Handwriting appears only where a teacher would write, so it always means a judgment.
 
 ## What I found
 
