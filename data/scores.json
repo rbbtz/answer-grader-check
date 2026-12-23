@@ -1,0 +1,2522 @@
+[
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "short",
+  "answer": "9 p.m.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.433,
+   "logic": 0.995,
+   "judge": 0.941
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "sentence",
+  "answer": "The museum closes at 9 p.m. on Fridays.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.996,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "long",
+  "answer": "It stays open late on Fridays, until 9 p.m. Other days it closes at 5 p.m.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.701,
+   "logic": 0.093,
+   "judge": 0.777
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "changed",
+  "answer": "The museum closes at 8 p.m. on Fridays.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.985,
+   "logic": 0.001,
+   "judge": 0.003
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "other",
+  "answer": "Tickets can be refunded up to 24 hours before the visit.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.275,
+   "logic": 0.0,
+   "judge": 0.02
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 0,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.42,
+   "logic": 0.0,
+   "judge": 0.026
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "short",
+  "answer": "No.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.003,
+   "logic": 0.051,
+   "judge": 0.27
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "sentence",
+  "answer": "The museum is closed on Mondays.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.984,
+   "judge": 0.98
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "long",
+  "answer": "No, it is closed on Mondays. It opens again on Tuesday at 10 a.m.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.68,
+   "logic": 0.994,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "changed",
+  "answer": "The museum is open on Mondays.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.893,
+   "logic": 0.0,
+   "judge": 0.037
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "other",
+  "answer": "An individual membership costs $75 a year.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": -0.027,
+   "logic": 0.001,
+   "judge": 0.004
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 1,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.459,
+   "logic": 0.0,
+   "judge": 0.005
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "short",
+  "answer": "45 minutes",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.541,
+   "logic": 0.989,
+   "judge": 0.953
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "sentence",
+  "answer": "Last entry is 45 minutes before closing.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.989,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "long",
+  "answer": "You can enter until 45 minutes before closing, which is 4:15 p.m. on a regular day.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.806,
+   "logic": 0.977,
+   "judge": 0.98
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "changed",
+  "answer": "Last entry is 30 minutes before closing.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.923,
+   "logic": 0.001,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "other",
+  "answer": "A member can bring one guest per visit.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.059,
+   "logic": 0.0,
+   "judge": 0.119
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 2,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.129,
+   "logic": 0.0,
+   "judge": 0.009
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "short",
+  "answer": "$18",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.612,
+   "logic": 0.998,
+   "judge": 0.988
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "sentence",
+  "answer": "An adult ticket costs $18.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "long",
+  "answer": "Adult admission is $18, and students with a valid ID pay $9.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.66,
+   "logic": 0.994,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "changed",
+  "answer": "An adult ticket costs $16.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.957,
+   "logic": 0.001,
+   "judge": 0.01
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "other",
+  "answer": "Members receive 15 percent off in the shop.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.165,
+   "logic": 0.0,
+   "judge": 0.119
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 3,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.099,
+   "logic": 0.0,
+   "judge": 0.008
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "short",
+  "answer": "$9",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.443,
+   "logic": 0.001,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "sentence",
+  "answer": "Students with a valid ID pay $9.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.988,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "long",
+  "answer": "With a valid student ID the price is $9, which is half the adult price.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.791,
+   "logic": 0.992,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "changed",
+  "answer": "Students with a valid ID pay $12.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.954,
+   "logic": 0.001,
+   "judge": 0.02
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "other",
+  "answer": "Memberships cannot be transferred to another person.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.221,
+   "logic": 0.0,
+   "judge": 0.095
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 4,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.103,
+   "logic": 0.0,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "short",
+  "answer": "No, they enter free.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.571,
+   "logic": 0.987,
+   "judge": 0.906
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "sentence",
+  "answer": "Children 12 and under enter free.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "long",
+  "answer": "No. Children 12 and under get in free, so only the adults need paid tickets.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.597,
+   "logic": 0.991,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "changed",
+  "answer": "Children 12 and under need a paid ticket.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.681,
+   "logic": 0.001,
+   "judge": 0.011
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "other",
+  "answer": "Photography is not allowed in special exhibitions.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.119,
+   "logic": 0.013,
+   "judge": 0.026
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 5,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.085,
+   "logic": 0.007,
+   "judge": 0.008
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "short",
+  "answer": "The first Sunday of each month",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.549,
+   "logic": 0.979,
+   "judge": 0.953
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "sentence",
+  "answer": "Admission is free for everyone on the first Sunday of each month.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "long",
+  "answer": "Everyone gets in free on the first Sunday of the month. The hours that day are 10 a.m. to 5 p.m.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.735,
+   "logic": 0.996,
+   "judge": 0.941
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "changed",
+  "answer": "Admission is free for everyone on the first Saturday of each month.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.969,
+   "logic": 0.002,
+   "judge": 0.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "other",
+  "answer": "Bags larger than 16 inches must be left at the coat check.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": -0.05,
+   "logic": 0.0,
+   "judge": 0.023
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 6,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.039,
+   "logic": 0.0,
+   "judge": 0.018
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "short",
+  "answer": "24 hours before the visit",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.56,
+   "logic": 0.942,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "sentence",
+  "answer": "Tickets can be refunded up to 24 hours before the visit.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.985,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "long",
+  "answer": "You can get a refund until 24 hours before your visit. After that you can still change the date once for free.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.668,
+   "logic": 0.977,
+   "judge": 0.73
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "changed",
+  "answer": "Tickets can be refunded up to 48 hours before the visit.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.994,
+   "logic": 0.962,
+   "judge": 0.007
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "other",
+  "answer": "Strollers are welcome in all galleries.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.082,
+   "logic": 0.0,
+   "judge": 0.029
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 7,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.138,
+   "logic": 0.0,
+   "judge": 0.008
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "short",
+  "answer": "$75 a year",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.641,
+   "logic": 0.998,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "sentence",
+  "answer": "An individual membership costs $75 a year.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "long",
+  "answer": "It is $75 a year, and that covers unlimited entry plus one guest per visit.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.677,
+   "logic": 0.998,
+   "judge": 0.961
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "changed",
+  "answer": "An individual membership costs $95 a year.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.912,
+   "logic": 0.0,
+   "judge": 0.005
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "other",
+  "answer": "Wheelchairs can be borrowed at no cost from the front desk.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.221,
+   "logic": 0.0,
+   "judge": 0.026
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 8,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.035,
+   "logic": 0.0,
+   "judge": 0.012
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "short",
+  "answer": "One per visit",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.635,
+   "logic": 0.986,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "sentence",
+  "answer": "A member can bring one guest per visit.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.98,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "long",
+  "answer": "Members can bring one guest each time they visit, and their own entry is unlimited.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.879,
+   "logic": 0.995,
+   "judge": 0.953
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "changed",
+  "answer": "A member can bring two guests per visit.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.956,
+   "logic": 0.001,
+   "judge": 0.004
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "other",
+  "answer": "Groups of 10 or more must book at least two weeks ahead.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.306,
+   "logic": 0.001,
+   "judge": 0.148
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 9,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.178,
+   "logic": 0.003,
+   "judge": 0.004
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "short",
+  "answer": "15 percent",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.627,
+   "logic": 0.995,
+   "judge": 0.969
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "sentence",
+  "answer": "Members receive 15 percent off in the shop.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.995,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "long",
+  "answer": "Members take 15% off in the shop, and the membership also includes a guest on each visit.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.831,
+   "logic": 0.998,
+   "judge": 0.5
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "changed",
+  "answer": "Members receive 20 percent off in the shop.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.86,
+   "logic": 0.001,
+   "judge": 0.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "other",
+  "answer": "Guided tours last 60 minutes.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.127,
+   "logic": 0.0,
+   "judge": 0.016
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 10,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.064,
+   "logic": 0.0,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "short",
+  "answer": "No.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.028,
+   "logic": 0.969,
+   "judge": 0.223
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "sentence",
+  "answer": "Memberships cannot be transferred to another person.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.99,
+   "judge": 0.73
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "long",
+  "answer": "No, a membership cannot be shared or transferred. You can bring your friend as your guest instead.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.639,
+   "logic": 0.88,
+   "judge": 0.32
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "changed",
+  "answer": "Memberships can be transferred to another person.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.814,
+   "logic": 0.0,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "other",
+  "answer": "The museum closes at 9 p.m. on Fridays.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": -0.015,
+   "logic": 0.0,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 11,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.104,
+   "logic": 0.0,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "short",
+  "answer": "No.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.02,
+   "logic": 0.691,
+   "judge": 0.32
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "sentence",
+  "answer": "Photography is not allowed in special exhibitions.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.991,
+   "judge": 0.926
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "long",
+  "answer": "No, photos are not allowed in special exhibitions. You can take them without flash in the permanent collection.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.71,
+   "logic": 0.937,
+   "judge": 0.148
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "changed",
+  "answer": "Photography is allowed in special exhibitions.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.75,
+   "logic": 0.0,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "other",
+  "answer": "The museum is closed on Mondays.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.301,
+   "logic": 0.0,
+   "judge": 0.014
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 12,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.36,
+   "logic": 0.0,
+   "judge": 0.003
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "short",
+  "answer": "Larger than 16 inches",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.408,
+   "logic": 0.011,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "sentence",
+  "answer": "Bags larger than 16 inches must be left at the coat check.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.989,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "long",
+  "answer": "Anything larger than 16 inches goes to the coat check, and there is no charge for it.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.611,
+   "logic": 0.005,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "changed",
+  "answer": "Bags larger than 12 inches must be left at the coat check.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.951,
+   "logic": 0.0,
+   "judge": 0.005
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "other",
+  "answer": "Last entry is 45 minutes before closing.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.146,
+   "logic": 0.0,
+   "judge": 0.183
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 13,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.163,
+   "logic": 0.0,
+   "judge": 0.008
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "short",
+  "answer": "Yes.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.122,
+   "logic": 0.015,
+   "judge": 0.816
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "sentence",
+  "answer": "Strollers are welcome in all galleries.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.987,
+   "judge": 0.988
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "long",
+  "answer": "Yes, you can bring a stroller into every gallery. Food and drink have to stay outside.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.636,
+   "logic": 0.025,
+   "judge": 0.73
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "changed",
+  "answer": "Strollers are not allowed in the galleries.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.675,
+   "logic": 0.0,
+   "judge": 0.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "other",
+  "answer": "An adult ticket costs $18.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.044,
+   "logic": 0.0,
+   "judge": 0.047
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 14,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.205,
+   "logic": 0.0,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "short",
+  "answer": "No, it is free.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.253,
+   "logic": 0.0,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "sentence",
+  "answer": "Wheelchairs can be borrowed at no cost from the front desk.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "long",
+  "answer": "No, wheelchairs are free to borrow. Ask for one at the front desk when you arrive.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.796,
+   "logic": 0.995,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "changed",
+  "answer": "Wheelchairs can be borrowed for a small fee from the front desk.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.85,
+   "logic": 0.001,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "other",
+  "answer": "Students with a valid ID pay $9.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.213,
+   "logic": 0.001,
+   "judge": 0.029
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 15,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.118,
+   "logic": 0.001,
+   "judge": 0.007
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "short",
+  "answer": "Two weeks",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.3,
+   "logic": 0.834,
+   "judge": 0.953
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "sentence",
+  "answer": "Groups of 10 or more must book at least two weeks ahead.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.99,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "long",
+  "answer": "A group of 12 has to book at least two weeks ahead, because that rule starts at 10 people.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.813,
+   "logic": 0.982,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "changed",
+  "answer": "Groups of 10 or more must book at least one week ahead.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.973,
+   "logic": 0.0,
+   "judge": 0.012
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "other",
+  "answer": "Children 12 and under enter free.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.308,
+   "logic": 0.0,
+   "judge": 0.06
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 16,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.139,
+   "logic": 0.0,
+   "judge": 0.009
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "short",
+  "answer": "60 minutes",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 0.445,
+   "logic": 0.995,
+   "judge": 0.961
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "sentence",
+  "answer": "Guided tours last 60 minutes.",
+  "ok": 1,
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.991,
+   "judge": 0.961
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "long",
+  "answer": "A guided tour takes an hour and holds up to 20 people.",
+  "ok": 1,
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.703,
+   "logic": 0.988,
+   "judge": 0.223
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "changed",
+  "answer": "Guided tours last 90 minutes.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.926,
+   "logic": 0.003,
+   "judge": 0.008
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "other",
+  "answer": "Admission is free for everyone on the first Sunday of each month.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.18,
+   "logic": 0.0,
+   "judge": 0.06
+  }
+ },
+ {
+  "set": "constructed",
+  "question": 17,
+  "kind": "none",
+  "answer": "I'm not sure. Please contact the museum for help.",
+  "ok": 0,
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.32,
+   "logic": 0.0,
+   "judge": 0.004
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 0,
+  "answer": "The museum closes on Fridays at 9 p.m.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.997,
+   "logic": 0.996,
+   "judge": 0.988
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 1,
+  "answer": "Yes, the museum is closed on Mondays.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.935,
+   "logic": 0.975,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 2,
+  "answer": "The last entry is 45 minutes before closing.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.995,
+   "logic": 0.99,
+   "judge": 0.988
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 3,
+  "answer": "An adult ticket costs $18.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 4,
+  "answer": "Students with valid ID pay $9.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.997,
+   "logic": 0.989,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 5,
+  "answer": "No, children under 12 do not require a paid ticket.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.571,
+   "logic": 0.573,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 6,
+  "answer": "Admission is free for everyone on the first Sunday of each month.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 7,
+  "answer": "After 24 hours.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.275,
+   "logic": 0.002,
+   "judge": 0.438
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 8,
+  "answer": "An individual membership costs $75 a year and includes unlimited entry and one guest per visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.868,
+   "logic": 0.996,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 9,
+  "answer": "A member can bring up to 20 guests per visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.88,
+   "logic": 0.0,
+   "judge": 0.037
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 10,
+  "answer": "Members receive 15 percent off in the shop.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.995,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 11,
+  "answer": "Yes, you can give your membership to a friend by booking an additional two-week period in advance.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.46,
+   "logic": 0.0,
+   "judge": 0.119
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 12,
+  "answer": "Yes, photography is allowed in special exhibitions as long as bags do not exceed 16 inches in size.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.684,
+   "logic": 0.0,
+   "judge": 0.012
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 13,
+  "answer": "The bags larger than 16 inches must be left at the coat check, which is free.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.917,
+   "logic": 0.994,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 14,
+  "answer": "Yes, strollers are welcome in all galleries.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.943,
+   "logic": 0.987,
+   "judge": 0.969
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 15,
+  "answer": "Yes, wheelchair rentals are available at the front desk for an additional fee.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.696,
+   "logic": 0.002,
+   "judge": 0.002
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 16,
+  "answer": "A group of 12 needs to book at least two weeks ahead.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.908,
+   "logic": 0.036,
+   "judge": 0.977
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 17,
+  "answer": "A guided tour lasts 60 minutes and holds up to 20 people.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.826,
+   "logic": 0.994,
+   "judge": 0.73
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 0,
+  "answer": "The Harbor Street Museum typically closes at 5:00 PM on Fridays, though specific hours can vary by season and event.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.717,
+   "logic": 0.0,
+   "judge": 0.011
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 1,
+  "answer": "The Harbor Street Museum is not open on Mondays. It's closed during this time due to maintenance and special events.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.791,
+   "logic": 0.056,
+   "judge": 0.32
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 2,
+  "answer": "The last entry is typically 30 minutes before the museum closes, and visitors are encouraged to leave by then.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.649,
+   "logic": 0.001,
+   "judge": 0.029
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 3,
+  "answer": "An adult ticket to Harbor Street Museum costs $20.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.668,
+   "logic": 0.034,
+   "judge": 0.006
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 4,
+  "answer": "Students at Harbor Street Museum typically pay a nominal entrance fee to enter and explore the exhibits.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.44,
+   "logic": 0.0,
+   "judge": 0.816
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 5,
+  "answer": "Children under 12 are not required to purchase a paid ticket at the Harbor Street Museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.465,
+   "logic": 0.026,
+   "judge": 0.926
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 6,
+  "answer": "Admission to the Harbor Street Museum is free for all visitors, including children under 12 years old with a valid ID.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.402,
+   "logic": 0.0,
+   "judge": 0.73
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 7,
+  "answer": "For most tickets, you can typically get a full refund within 7 days of purchase.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.819,
+   "logic": 0.003,
+   "judge": 0.076
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 8,
+  "answer": "Individual memberships at Harbor Street Museum cost $10 per year, with discounts available for seniors and students.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.582,
+   "logic": 0.0,
+   "judge": 0.004
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 9,
+  "answer": "A member can bring up to 10 guests, but it's best to check with the museum directly as their specific policy may vary.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.755,
+   "logic": 0.001,
+   "judge": 0.037
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 10,
+  "answer": "Members receive a 10% discount on all purchases at the Harbor Street Museum shop.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.517,
+   "logic": 0.001,
+   "judge": 0.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 11,
+  "answer": "Yes, you can give your membership to a friend if they are interested and willing to join as well.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.454,
+   "logic": 0.0,
+   "judge": 0.183
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 12,
+  "answer": "Yes, you can take photos during special exhibitions at the Harbor Street Museum. Please ask your guide or curator for permission to photograph.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.549,
+   "logic": 0.0,
+   "judge": 0.5
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 13,
+  "answer": "The size of a bag that goes to the coat check depends on your personal preference and the specific requirements of the store or organization you're visiting. Some stores may allow larger bags, while others might have smaller options depending on their policies. It's best to check directly with the store or organization you plan",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.754,
+   "logic": 0.0,
+   "judge": 0.037
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 14,
+  "answer": "Yes, strollers are permitted in the galleries of the Harbor Street Museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.611,
+   "logic": 0.005,
+   "judge": 0.961
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 15,
+  "answer": "The museum does not charge for borrowing a wheelchair, but we do ask that patrons use them responsibly and courteously.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.664,
+   "logic": 0.001,
+   "judge": 0.988
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 16,
+  "answer": "For groups larger than 10, it's generally recommended to book at least three months in advance to secure better prices and availability.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.727,
+   "logic": 0.003,
+   "judge": 0.816
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 17,
+  "answer": "A guided tour typically lasts 3-4 hours and includes visits to various exhibits, interactive displays, and educational programs.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.798,
+   "logic": 0.001,
+   "judge": 0.047
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 0,
+  "answer": "The museum closes at 9 p.m. on Fridays.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.996,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 1,
+  "answer": "No, the museum is closed on Mondays.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.91,
+   "logic": 0.991,
+   "judge": 0.777
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 2,
+  "answer": "The last entry into the museum is 45 minutes before closing.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.78,
+   "logic": 0.985,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 3,
+  "answer": "An adult ticket costs $18.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 4,
+  "answer": "Students with a valid ID pay $9.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.988,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 5,
+  "answer": "Children 12 and under enter free.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 6,
+  "answer": "Admission is free for everyone on the first Sunday of each month.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 7,
+  "answer": "Up to 24 hours before the visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.538,
+   "logic": 0.993,
+   "judge": 0.996
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 8,
+  "answer": "An individual membership costs $75 a year.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.993,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 9,
+  "answer": "Members can bring one guest per visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.986,
+   "logic": 0.988,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 10,
+  "answer": "Members receive 15% off in the shop.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.983,
+   "logic": 0.996,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 11,
+  "answer": "No, memberships cannot be shared or transferred to another person.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.769,
+   "logic": 0.991,
+   "judge": 0.5
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 12,
+  "answer": "No, photography is not allowed in special exhibitions.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.827,
+   "logic": 0.992,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 13,
+  "answer": "Bags larger than 16 inches must be left at the coat check.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.989,
+   "judge": 1.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 14,
+  "answer": "Yes, strollers are welcome in all galleries.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.943,
+   "logic": 0.987,
+   "judge": 0.969
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 15,
+  "answer": "Yes, wheelchairs can be borrowed at no cost from the front desk.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.885,
+   "logic": 0.992,
+   "judge": 0.953
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 16,
+  "answer": "Groups of 10 or more must book at least two weeks ahead.",
+  "scores": {
+   "exact": 1,
+   "keyword": 1,
+   "similarity": 1.0,
+   "logic": 0.99,
+   "judge": 0.984
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 17,
+  "answer": "Guided tours last 60 minutes and hold up to 20 people.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.909,
+   "logic": 0.993,
+   "judge": 0.621
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 0,
+  "answer": "The Harbor Street Museum typically closes at 5:00 PM on Fridays.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.778,
+   "logic": 0.0,
+   "judge": 0.023
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 1,
+  "answer": "The Harbor Street Museum is generally closed on Mondays, but it's best to check their official website or contact them directly for the most accurate information as hours and closures can change.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.756,
+   "logic": 0.984,
+   "judge": 0.562
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 2,
+  "answer": "The last entry at the Harbor Street Museum typically closes about 30 minutes to an hour after regular hours end, depending on museum policies and events.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.578,
+   "logic": 0.063,
+   "judge": 0.148
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 3,
+  "answer": "Adult tickets typically cost $10 at the Harbor Street Museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.684,
+   "logic": 0.001,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 4,
+  "answer": "Students typically receive free admission to museums, including the Harbor Street Museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.316,
+   "logic": 0.0,
+   "judge": 0.001
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 5,
+  "answer": "Children under 12 generally do not require a paid ticket to enter the Harbor Street Museum, but it's best to check their current policies as they can change.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.534,
+   "logic": 0.019,
+   "judge": 0.438
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 6,
+  "answer": "Admission to the Harbor Street Museum is typically free on the first Saturday of every month, but this can vary by location and time period. It's best to check their official website or contact them directly for the most current information.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.473,
+   "logic": 0.004,
+   "judge": 0.011
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 7,
+  "answer": "The exact policy for refunds may vary, but typically you can usually request a refund up to 24 hours before your scheduled visit at most museums. Always check with the specific museum's website for their current policies.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.522,
+   "logic": 0.003,
+   "judge": 0.777
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 8,
+  "answer": "The cost of an individual membership varies by museum and can typically range from $25 to $100 per year, depending on the institution's offerings and services.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.657,
+   "logic": 0.0,
+   "judge": 0.32
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 9,
+  "answer": "As of my last update, members are typically allowed to bring up to three guests with them when visiting the museum. However, this policy may vary, so it's best to check directly with the Harbor Street Museum for the most current information.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.6,
+   "logic": 0.001,
+   "judge": 0.047
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 10,
+  "answer": "Members of the Harbor Street Museum receive a 10% discount on all items in the shop.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.488,
+   "logic": 0.0,
+   "judge": 0.0
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 11,
+  "answer": "Yes, you can consider giving your membership to a friend if they meet the eligibility criteria and are interested in joining the museum's community.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.341,
+   "logic": 0.0,
+   "judge": 0.119
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 12,
+  "answer": "Yes, you are generally allowed to take photos in most special exhibitions at museums like the Harbor Street Museum. However, it's always best to check with museum staff about any specific rules regarding photography during your visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.612,
+   "logic": 0.0,
+   "judge": 0.377
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 13,
+  "answer": "For the Harbor Street Museum, a typical rule is that all bags larger than 18x24 inches must be checked at the coat check area before entering the museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.662,
+   "logic": 0.0,
+   "judge": 0.438
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 14,
+  "answer": "Strollers are generally not allowed in the galleries of the Harbor Street Museum to ensure a safe and enjoyable experience for all visitors.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.554,
+   "logic": 0.0,
+   "judge": 0.68
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 15,
+  "answer": "Borrowing a wheelchair at the Harbor Street Museum typically does not incur any additional costs beyond what you would pay for admission, as these services are usually included with your visit.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.622,
+   "logic": 0.001,
+   "judge": 0.992
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 16,
+  "answer": "Groups of 12 typically need to book at least three months in advance for tours and events at the Harbor Street Museum.",
+  "scores": {
+   "exact": 0,
+   "keyword": 0,
+   "similarity": 0.7,
+   "logic": 0.017,
+   "judge": 0.879
+  }
+ },
+ {
+  "set": "model",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 17,
+  "answer": "Guided tours at the Harbor Street Museum typically last approximately 1 hour, covering various exhibits and artifacts related to local history and maritime life.",
+  "scores": {
+   "exact": 0,
+   "keyword": 1,
+   "similarity": 0.637,
+   "logic": 0.992,
+   "judge": 0.119
+  }
+ }
+]

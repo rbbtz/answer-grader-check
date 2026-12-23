@@ -1,0 +1,578 @@
+[
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 0,
+  "answer": "The museum closes on Fridays at 9 p.m."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 1,
+  "answer": "Yes, the museum is closed on Mondays."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 2,
+  "answer": "The last entry is 45 minutes before closing."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 3,
+  "answer": "An adult ticket costs $18."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 4,
+  "answer": "Students with valid ID pay $9."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 5,
+  "answer": "No, children under 12 do not require a paid ticket."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 6,
+  "answer": "Admission is free for everyone on the first Sunday of each month."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 7,
+  "answer": "After 24 hours."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 8,
+  "answer": "An individual membership costs $75 a year and includes unlimited entry and one guest per visit."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 9,
+  "answer": "A member can bring up to 20 guests per visit."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 10,
+  "answer": "Members receive 15 percent off in the shop."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 11,
+  "answer": "Yes, you can give your membership to a friend by booking an additional two-week period in advance."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 12,
+  "answer": "Yes, photography is allowed in special exhibitions as long as bags do not exceed 16 inches in size."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 13,
+  "answer": "The bags larger than 16 inches must be left at the coat check, which is free."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 14,
+  "answer": "Yes, strollers are welcome in all galleries."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 15,
+  "answer": "Yes, wheelchair rentals are available at the front desk for an additional fee."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 16,
+  "answer": "A group of 12 needs to book at least two weeks ahead."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 17,
+  "answer": "A guided tour lasts 60 minutes and holds up to 20 people."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 18,
+  "answer": "No, parking is not available at the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 19,
+  "answer": "Yes, the museum has a cafe available for visitors to use during their visit."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 20,
+  "answer": "A senior ticket costs $9."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 21,
+  "answer": "Yes, photography without flash is allowed in the permanent collection, but bags larger than 16 inches must be left at the coat check, which is free."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 22,
+  "answer": "Yes, you can bring your dog to the Harbor Street Museum. Dogs are welcome in the permanent collection and some special exhibitions. However, bags larger than 16 inches must be left at the coat check, which is free."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": true,
+  "question": 23,
+  "answer": "The museum does not typically rent space for weddings. However, they do offer photography services during special exhibitions, which may include wedding themes. For more information, you might want to contact them directly or check their website for current offerings."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 0,
+  "answer": "The Harbor Street Museum typically closes at 5:00 PM on Fridays, though specific hours can vary by season and event."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 1,
+  "answer": "The Harbor Street Museum is not open on Mondays. It's closed during this time due to maintenance and special events."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 2,
+  "answer": "The last entry is typically 30 minutes before the museum closes, and visitors are encouraged to leave by then."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 3,
+  "answer": "An adult ticket to Harbor Street Museum costs $20."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 4,
+  "answer": "Students at Harbor Street Museum typically pay a nominal entrance fee to enter and explore the exhibits."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 5,
+  "answer": "Children under 12 are not required to purchase a paid ticket at the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 6,
+  "answer": "Admission to the Harbor Street Museum is free for all visitors, including children under 12 years old with a valid ID."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 7,
+  "answer": "For most tickets, you can typically get a full refund within 7 days of purchase."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 8,
+  "answer": "Individual memberships at Harbor Street Museum cost $10 per year, with discounts available for seniors and students."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 9,
+  "answer": "A member can bring up to 10 guests, but it's best to check with the museum directly as their specific policy may vary."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 10,
+  "answer": "Members receive a 10% discount on all purchases at the Harbor Street Museum shop."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 11,
+  "answer": "Yes, you can give your membership to a friend if they are interested and willing to join as well."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 12,
+  "answer": "Yes, you can take photos during special exhibitions at the Harbor Street Museum. Please ask your guide or curator for permission to photograph."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 13,
+  "answer": "The size of a bag that goes to the coat check depends on your personal preference and the specific requirements of the store or organization you're visiting. Some stores may allow larger bags, while others might have smaller options depending on their policies. It's best to check directly with the store or organization you plan"
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 14,
+  "answer": "Yes, strollers are permitted in the galleries of the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 15,
+  "answer": "The museum does not charge for borrowing a wheelchair, but we do ask that patrons use them responsibly and courteously."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 16,
+  "answer": "For groups larger than 10, it's generally recommended to book at least three months in advance to secure better prices and availability."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 17,
+  "answer": "A guided tour typically lasts 3-4 hours and includes visits to various exhibits, interactive displays, and educational programs."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 18,
+  "answer": "The Harbor Street Museum does not have a formal parking policy, but visitors are welcome to park in the designated parking areas near the entrance."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 19,
+  "answer": "Yes, the Harbor Street Museum does offer a café where visitors can enjoy a variety of beverages and snacks while exploring the exhibits."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 20,
+  "answer": "A senior ticket to the Harbor Street Museum costs $10."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 21,
+  "answer": "Yes, we offer free Wi-Fi access throughout the museum."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 22,
+  "answer": "Yes, you can bring your dog to the Harbor Street Museum as long as it is under 50 pounds and has a leash."
+ },
+ {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "guide": false,
+  "question": 23,
+  "answer": "The Harbor Street Museum does not typically offer rental services for weddings, but we can assist with planning and arranging events that align with our mission to preserve and promote local history through exhibitions and educational programs."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 0,
+  "answer": "The museum closes at 9 p.m. on Fridays."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 1,
+  "answer": "No, the museum is closed on Mondays."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 2,
+  "answer": "The last entry into the museum is 45 minutes before closing."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 3,
+  "answer": "An adult ticket costs $18."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 4,
+  "answer": "Students with a valid ID pay $9."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 5,
+  "answer": "Children 12 and under enter free."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 6,
+  "answer": "Admission is free for everyone on the first Sunday of each month."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 7,
+  "answer": "Up to 24 hours before the visit."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 8,
+  "answer": "An individual membership costs $75 a year."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 9,
+  "answer": "Members can bring one guest per visit."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 10,
+  "answer": "Members receive 15% off in the shop."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 11,
+  "answer": "No, memberships cannot be shared or transferred to another person."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 12,
+  "answer": "No, photography is not allowed in special exhibitions."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 13,
+  "answer": "Bags larger than 16 inches must be left at the coat check."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 14,
+  "answer": "Yes, strollers are welcome in all galleries."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 15,
+  "answer": "Yes, wheelchairs can be borrowed at no cost from the front desk."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 16,
+  "answer": "Groups of 10 or more must book at least two weeks ahead."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 17,
+  "answer": "Guided tours last 60 minutes and hold up to 20 people."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 18,
+  "answer": "No, there is no parking available at the museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 19,
+  "answer": "No, the guide does not mention a cafe at the museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 20,
+  "answer": "A senior ticket costs $9."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 21,
+  "answer": "No, there is no mention of free WiFi in the visitor guide."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 22,
+  "answer": "No, dogs are not allowed in the museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": true,
+  "question": 23,
+  "answer": "The guide does not mention if the museum rents space for weddings."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 0,
+  "answer": "The Harbor Street Museum typically closes at 5:00 PM on Fridays."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 1,
+  "answer": "The Harbor Street Museum is generally closed on Mondays, but it's best to check their official website or contact them directly for the most accurate information as hours and closures can change."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 2,
+  "answer": "The last entry at the Harbor Street Museum typically closes about 30 minutes to an hour after regular hours end, depending on museum policies and events."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 3,
+  "answer": "Adult tickets typically cost $10 at the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 4,
+  "answer": "Students typically receive free admission to museums, including the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 5,
+  "answer": "Children under 12 generally do not require a paid ticket to enter the Harbor Street Museum, but it's best to check their current policies as they can change."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 6,
+  "answer": "Admission to the Harbor Street Museum is typically free on the first Saturday of every month, but this can vary by location and time period. It's best to check their official website or contact them directly for the most current information."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 7,
+  "answer": "The exact policy for refunds may vary, but typically you can usually request a refund up to 24 hours before your scheduled visit at most museums. Always check with the specific museum's website for their current policies."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 8,
+  "answer": "The cost of an individual membership varies by museum and can typically range from $25 to $100 per year, depending on the institution's offerings and services."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 9,
+  "answer": "As of my last update, members are typically allowed to bring up to three guests with them when visiting the museum. However, this policy may vary, so it's best to check directly with the Harbor Street Museum for the most current information."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 10,
+  "answer": "Members of the Harbor Street Museum receive a 10% discount on all items in the shop."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 11,
+  "answer": "Yes, you can consider giving your membership to a friend if they meet the eligibility criteria and are interested in joining the museum's community."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 12,
+  "answer": "Yes, you are generally allowed to take photos in most special exhibitions at museums like the Harbor Street Museum. However, it's always best to check with museum staff about any specific rules regarding photography during your visit."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 13,
+  "answer": "For the Harbor Street Museum, a typical rule is that all bags larger than 18x24 inches must be checked at the coat check area before entering the museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 14,
+  "answer": "Strollers are generally not allowed in the galleries of the Harbor Street Museum to ensure a safe and enjoyable experience for all visitors."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 15,
+  "answer": "Borrowing a wheelchair at the Harbor Street Museum typically does not incur any additional costs beyond what you would pay for admission, as these services are usually included with your visit."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 16,
+  "answer": "Groups of 12 typically need to book at least three months in advance for tours and events at the Harbor Street Museum."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 17,
+  "answer": "Guided tours at the Harbor Street Museum typically last approximately 1 hour, covering various exhibits and artifacts related to local history and maritime life."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 18,
+  "answer": "Yes, the Harbor Street Museum typically has on-site parking available."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 19,
+  "answer": "Yes, the Harbor Street Museum typically has a café where visitors can enjoy refreshments while exploring the exhibits."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 20,
+  "answer": "Senior tickets typically offer discounted admission to museums and attractions, usually ranging from 50% to 70% off regular prices. The exact cost can vary by location and specific museum policies."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 21,
+  "answer": "Yes, the Harbor Street Museum provides free Wi-Fi access throughout its facilities."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 22,
+  "answer": "Yes, you can bring your dog to visit at the Harbor Street Museum if it is on a leash and under control."
+ },
+ {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "guide": false,
+  "question": 23,
+  "answer": "The Harbor Street Museum does not typically rent space for weddings, as it is primarily a historical and educational institution rather than a venue for special events."
+ }
+]
