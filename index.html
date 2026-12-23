@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answer Grader Check</title>
+<meta name="description" content="Tests whether automatic graders can tell a right AI answer from a wrong one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7d23e'/%3E%3Cpath d='M7 9l8 14M15 9l-8 14M18 17l3 4 6-10' fill='none' stroke='%23201b2e' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <p class="name">Answer Grader Check</p>
+  <h1 id="headline"></h1>
+  <p class="lede">Teams use automatic graders to decide whether an AI assistant is good enough to ship. This project grades the graders, using answers already known to be right or wrong.</p>
+</header>
+<main>
+  <section>
+    <h2>One question, six answers, five graders</h2>
+    <label class="pick" for="question">Question <select id="question"></select></label>
+    <p id="reference"></p>
+    <div class="scroll"><table id="example"></table></div>
+    <p class="note">A yellow cell is a mistake: the grader passed a wrong answer or failed a right one.</p>
+  </section>
+  <section>
+    <h2>How often each grader gets it right</h2>
+    <p>Each number covers 18 questions. Move a cutoff to see what it costs: a stricter grader catches more errors and rejects more good answers.</p>
+    <div class="scroll"><table id="summary"></table></div>
+    <p><button type="button" id="reset">Reset the cutoffs</button></p>
+  </section>
+  <section>
+    <h2>Then two real AI models took the test</h2>
+    <p id="realnote"></p>
+    <div class="scroll"><table id="models"></table></div>
+    <h3>Do the graders agree with the labels on real answers?</h3>
+    <div class="scroll"><table id="agree"></table></div>
+    <h3>Read the answers</h3>
+    <label class="pick" for="setup">Model <select id="setup"></select></label>
+    <ul id="answers"></ul>
+  </section>
+  <footer id="foot">The museum is fictional. No model could have learned its rules in training, so an answer given without the guide is a guess. Labels for the model answers were assigned with an AI assistant reading each answer against the guide. No independent human rater has checked them.</footer>
+</main>
+<script src="data/results.js"></script>
+<script src="src/stats.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
