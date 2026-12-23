@@ -44,3 +44,8 @@ test('the numbers quoted in the README match the data', () => {
   assert.deepEqual([balanced(real, 'judge', c).wrong.n, balanced(real, 'judge', c).wrong.of], [26, 32]);
   assert.deepEqual([balanced(real, 'logic', c).wrong.n, balanced(real, 'logic', c).right.n], [32, 32]);
 });
+
+const S = require('../src/stats.js');
+test('cost counts a leaked wrong answer at its weight', () => { const rows = [row(1, 0.9), row(1, 0.2), row(0, 0.95)]; assert.equal(S.cost(rows, 'similarity', { similarity: 0.5 }, 5), 6); });
+test('the best cutoff is never beaten by any other cutoff', () => { for (const g of ['similarity', 'logic', 'judge']) for (const w of [1, 5, 20]) { const b = S.bestCutoff(RESULTS.constructed, g, w); for (let k = 1; k < 100; k++) assert.ok(S.cost(RESULTS.constructed, g, { [g]: k / 100 }, w) >= b.cost); assert.equal(S.cost(RESULTS.constructed, g, { [g]: b.cutoff }, w), b.cost); } });
+test('requiring two graders to agree never lets through more wrong answers', () => { const c = startCutoffs(), one = balanced(RESULTS.constructed, 'judge', c), two = S.pair(RESULTS.constructed, 'judge', 'logic', c); assert.ok(two.wrong.n >= one.wrong.n && two.right.n <= one.right.n); });
