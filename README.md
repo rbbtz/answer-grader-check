@@ -4,6 +4,8 @@
 
 [Open the live demo](https://rbbtz.github.io/answer-grader-check/)
 
+[![Test](https://github.com/rbbtz/answer-grader-check/actions/workflows/test.yml/badge.svg)](https://github.com/rbbtz/answer-grader-check/actions/workflows/test.yml)
+
 ![Five blue exam books, each showing a grader and the grade it earned](docs/screenshot.png)
 
 ---
@@ -118,6 +120,24 @@ npm test
 ```
 
 Built with Python, PyTorch, Hugging Face Transformers, JavaScript, HTML and CSS.
+
+## Quality checks
+
+GitHub Actions runs these on every change:
+
+| Check | Tool |
+|---|---|
+| Code style and common mistakes | [Biome](https://biomejs.dev) |
+| Calculations | Node's built-in test runner |
+| Every page in a real browser, at desktop and phone size | [Playwright](https://playwright.dev) |
+| Accessibility rules, WCAG 2.1 AA | [axe](https://github.com/dequelabs/axe-core) |
+
+```
+npm install
+npm run lint
+npm test
+npm run e2e
+```
 
 ## About
 
