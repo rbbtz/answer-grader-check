@@ -24,7 +24,7 @@
     <p id="reference"></p>
     <ol id="mine"></ol>
     <p class="after"><button type="button" id="reveal">Show how the graders marked them</button> <button type="button" id="nextq">Next question</button> <span id="tally" role="status"></span></p>
-    <div class="scroll" tabindex="0" role="region" aria-label="Scrolls sideways on small screens"><table id="example" hidden></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="How the graders marked this answer"><table id="example" hidden></table></div>
   </section>
   <section class="sheet">
     <h2>Set the cutoffs for your product</h2>
@@ -32,20 +32,20 @@
     <label class="cost" for="weight">Letting a wrong answer through is <b id="weighttext"></b> as bad as rejecting a good one<input type="range" id="weight" min="0" max="5" step="1" value="2"></label>
     <div id="advice"></div>
     <p><button type="button" id="usebest">Use the best cutoffs</button> <button type="button" id="reset">Reset the cutoffs</button> <button type="button" id="save">Download the marks (CSV)</button></p>
-    <div class="scroll" tabindex="0" role="region" aria-label="Scrolls sideways on small screens"><table id="summary"></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Mistakes at your cutoffs"><table id="summary"></table></div>
     <p class="note">These cutoffs are tuned on the same 108 answers they are scored on, so expect slightly worse results on new ones.</p>
   </section>
   <section class="sheet">
     <h2>What if two graders must agree?</h2>
     <p>An answer passes only when both say it should. Each square shows wrong answers caught, then right answers passed.</p>
-    <div class="scroll" tabindex="0" role="region" aria-label="Scrolls sideways on small screens"><table id="pairs"></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Results when two graders must agree"><table id="pairs"></table></div>
   </section>
   <section class="sheet">
     <h2>Then two real AI models took the test</h2>
     <p id="realnote"></p>
-    <div class="scroll" tabindex="0" role="region" aria-label="Scrolls sideways on small screens"><table id="models"></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="How the two AI models did"><table id="models"></table></div>
     <h3>Do the graders agree with the labels on real answers?</h3>
-    <div class="scroll" tabindex="0" role="region" aria-label="Scrolls sideways on small screens"><table id="agree"></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="How often graders agree with the labels"><table id="agree"></table></div>
     <h3>Read the answers</h3>
     <div class="tools"><label class="pick" for="setup">Model <select id="setup"></select></label> <label class="pick" for="only">Show <select id="only"><option value="">Every answer</option><option value="0">Mistakes only</option></select></label></div>
     <ul id="answers"></ul>
