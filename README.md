@@ -29,7 +29,7 @@ I tested five graders on answers already known to be right or wrong. The setting
 
 ## How the design works
 
-The graders are taking an exam, so the page is one. Each grader has a blue answer book with a grade on it. Marks are in red pen. Handwriting appears only where a teacher would write, so it always means a judgment.
+Each grader gets one shape in one color. The idea comes from the Bauhaus, where Wassily Kandinsky asked students in 1923 which color belongs to the circle, the square and the triangle. The grade sits inside the shape, so five report cards read at a glance. Below them the page turns white, and red marks only mistakes. The typeface is League Spartan, a bold geometric sans serif.
 
 ## What I found
 
