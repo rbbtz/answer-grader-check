@@ -1,11 +1,11 @@
-/* An exam: blue answer books, ruled paper, red pen. Handwriting is used only for marks a grader would write. */
+/* Three shapes in three colors, after the Bauhaus question of which color belongs to which form. Red also marks every mistake. */
 :root {
-  --ink: #17233f;
-  --soft: #52607d;
-  --book: #a9c8e6;
-  --deep: #7fa9d1;
-  --red: #d01c2c;
-  --rule: #c9dcf0;
+  --ink: #111;
+  --soft: #505050;
+  --yellow: #ffd500;
+  --blue: #0a4fd0;
+  --red: #e0162b;
+  --rule: #cfcfcf;
   color-scheme: light;
 }
 * {
@@ -16,12 +16,12 @@ p {
 }
 body {
   margin: 0;
-  background: #e4eaf1;
+  background: #fff;
   color: var(--ink);
   font:
-    400 19px / 1.5 "Zilla Slab",
-    Georgia,
-    serif;
+    400 20px / 1.4 "League Spartan",
+    system-ui,
+    sans-serif;
 }
 h1,
 h2,
@@ -47,75 +47,72 @@ input {
   outline-offset: 2px;
 }
 .cover {
-  background: var(--book);
-  padding: 22px clamp(16px, 4vw, 60px) 60px;
-  border-bottom: 10px solid var(--deep);
+  padding: 22px 0 0;
 }
 .name {
   font-weight: 700;
 }
 h1 {
-  font-size: clamp(36px, 5.4vw, 72px);
-  line-height: 1;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  margin: 24px 0 14px;
-  max-width: 21ch;
+  font-size: clamp(40px, 6.4vw, 98px);
+  line-height: 0.92;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  margin-top: 26px;
+  margin-bottom: 16px;
+  max-width: 17ch;
   text-wrap: balance;
 }
 .lede {
-  font-size: 21px;
-  line-height: 1.4;
-  max-width: 58ch;
+  font-size: 23px;
+  line-height: 1.32;
+  max-width: 54ch;
 }
 #books {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
-  margin-top: 34px;
+  margin-top: 38px;
 }
 #books li {
-  background: #c4daf0;
-  border: 2px solid var(--ink);
-  padding: 16px 16px 18px;
-  min-height: 300px;
-  position: relative;
-  box-shadow: inset 9px 0 #8fb4d8;
-  padding-left: 26px;
   display: flex;
   flex-direction: column;
+  position: relative;
+  padding: 20px 20px 22px;
+  min-height: 420px;
+  background: var(--yellow);
 }
 #books .label {
-  background: #fff;
-  border: 2px solid var(--ink);
-  padding: 8px 11px;
-  line-height: 1.25;
-  font-size: 17px;
-  min-height: 138px;
+  line-height: 1.22;
+  font-size: 18px;
+  min-height: 134px;
 }
 #books small {
-  display: block;
-  font-size: 15px;
-  color: var(--soft);
+  display: none;
 }
 #books b {
   display: block;
-  border-bottom: 1.5px solid var(--ink);
-  margin-bottom: 5px;
-  font-size: 21px;
+  margin-bottom: 6px;
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 #books em {
   font:
-    400 86px / 1 "Gochi Hand",
-    cursive;
-  color: var(--red);
-  transform: rotate(-7deg);
-  margin: 10px 0 2px 6px;
-  align-self: flex-start;
+    800 78px / 1 "League Spartan",
+    sans-serif;
+  letter-spacing: -0.06em;
+  width: min(100%, 178px);
+  aspect-ratio: 1;
+  margin: 14px auto 18px;
+  display: grid;
+  place-content: center;
+  padding-top: 0.12em;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 50%;
 }
 #books .marks {
-  font-size: 16px;
-  line-height: 1.3;
+  font-size: 18px;
+  line-height: 1.2;
   margin-top: auto;
 }
 main {
@@ -124,33 +121,27 @@ main {
   margin: auto;
 }
 .sheet {
-  background: #fff;
-  padding: 30px clamp(18px, 4vw, 54px) 38px clamp(34px, 7vw, 104px);
-  margin-top: 26px;
-  position: relative;
+  border-top: 12px solid var(--ink);
+  padding: 22px 0 14px;
+  margin-top: 54px;
 }
-.sheet::before {
-  content: "";
-  position: absolute;
-  left: clamp(20px, 5vw, 74px);
-  top: 0;
-  bottom: 0;
-  border-left: 2px solid #ee9aa2;
-}
+
 h2 {
-  font-size: 33px;
-  line-height: 1.1;
-  font-weight: 700;
-  letter-spacing: -0.015em;
+  font-size: clamp(32px, 3.6vw, 50px);
+  line-height: 0.98;
+  font-weight: 800;
+  letter-spacing: -0.05em;
 }
 h2 + p {
   color: var(--soft);
-  max-width: 68ch;
-  margin-top: 5px;
+  max-width: 64ch;
+  margin-top: 10px;
 }
 h3 {
-  font-size: 24px;
-  margin: 34px 0 4px;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin: 38px 0 4px;
 }
 .note {
   color: var(--soft);
@@ -167,8 +158,8 @@ h3 {
   white-space: nowrap;
 }
 select {
-  padding: 6px 9px;
-  border: 2px solid var(--ink);
+  padding: 9px 11px 6px;
+  border: 3px solid var(--ink);
   background: #fff;
   border-radius: 0;
   max-width: 100%;
@@ -216,20 +207,20 @@ select {
   stroke-linejoin: round;
 }
 button {
-  border: 2px solid var(--ink);
+  border: 3px solid var(--ink);
   background: #fff;
   color: var(--ink);
-  padding: 6px 15px;
-  font-weight: 600;
+  padding: 9px 17px 6px;
+  font-weight: 700;
   cursor: pointer;
   border-radius: 0;
 }
 button:hover:not(:disabled) {
-  background: #dfeaf6;
+  background: var(--yellow);
 }
 button:disabled {
   color: var(--soft);
-  border-color: #9fb0c8;
+  border-color: #a8a8a8;
   cursor: default;
 }
 .after,
@@ -269,8 +260,8 @@ input[type="range"] {
 }
 .dial strong {
   font:
-    400 25px / 1 "Gochi Hand",
-    cursive;
+    800 25px / 1 "League Spartan",
+    sans-serif;
   color: var(--red);
 }
 #advice {
@@ -323,11 +314,11 @@ td.miss {
   box-shadow: inset 0 -3px var(--red);
 }
 td.star {
-  background: #fff2a8;
+  background: var(--yellow);
   padding-left: 10px;
 }
 td.none {
-  background: #f2f5f9;
+  background: #f1f1f1;
 }
 #pairs td {
   padding-left: 10px;
@@ -351,8 +342,8 @@ td.none {
 }
 #answers .red {
   font:
-    400 23px / 1.1 "Gochi Hand",
-    cursive;
+    700 19px / 1.2 "League Spartan",
+    sans-serif;
   color: var(--red);
   margin-top: 4px;
 }
@@ -363,6 +354,49 @@ footer {
 }
 footer a {
   color: inherit;
+}
+.cover > :not(#books) {
+  margin-left: clamp(16px, 4vw, 60px);
+  margin-right: clamp(16px, 4vw, 60px);
+}
+#books li:nth-child(2) {
+  background: var(--blue);
+  color: #fff;
+}
+#books li:nth-child(3) {
+  background: var(--red);
+  color: #fff;
+}
+#books li:nth-child(4) {
+  background: var(--ink);
+  color: #fff;
+}
+#books li:nth-child(5) {
+  background: #e4e4e4;
+}
+#books li:nth-child(2) em {
+  background: var(--yellow);
+  color: var(--ink);
+  border-radius: 0;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  padding-top: 0.9em;
+  font-size: 58px;
+}
+#books li:nth-child(3) em {
+  background: var(--ink);
+  border-radius: 0;
+}
+#books li:nth-child(4) em {
+  background: var(--red);
+  border-radius: 0 100% 0 0;
+  place-content: end start;
+  padding: 0 0 0.05em 0.16em;
+}
+#books li:nth-child(5) em {
+  background: var(--red);
+  border-radius: 0;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  font-size: 62px;
 }
 @media (max-width: 1000px) {
   #books {
@@ -382,10 +416,9 @@ footer a {
   #books {
     display: flex;
     overflow-x: auto;
-    margin-right: -16px;
   }
   #books li {
-    flex: 0 0 215px;
+    flex: 0 0 240px;
   }
   .pick select {
     display: block;
