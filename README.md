@@ -6,7 +6,7 @@
 
 [![Test](https://github.com/rbbtz/answer-grader-check/actions/workflows/test.yml/badge.svg)](https://github.com/rbbtz/answer-grader-check/actions/workflows/test.yml)
 
-![Five blue exam books, each showing a grader and the grade it earned](docs/screenshot.png)
+![Five report cards, each showing a grader and the grade it earned](docs/screenshot.png)
 
 ---
 
@@ -29,7 +29,9 @@ I tested five graders on answers already known to be right or wrong. The setting
 
 ## How the design works
 
-Each grader gets one shape in one color. The idea comes from the Bauhaus, where Wassily Kandinsky asked students in 1923 which color belongs to the circle, the square and the triangle. The grade sits inside the shape, so five report cards read at a glance. Below them the page turns white, and red marks only mistakes. The typeface is League Spartan, a bold geometric sans serif.
+Each grader gets one shape in one color. The idea comes from the Bauhaus, where Wassily Kandinsky asked students in 1923 which color belongs to the circle, the square and the triangle. The grade sits inside the shape, so five report cards read at a glance. Below them the page turns white, and rust marks only mistakes. The typeface is League Spartan, a bold geometric sans serif.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## What I found
 

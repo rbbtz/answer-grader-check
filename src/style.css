@@ -1,11 +1,11 @@
 /* Three shapes in three colors, after the Bauhaus question of which color belongs to which form. Red also marks every mistake. */
 :root {
-  --ink: #111;
-  --soft: #505050;
-  --yellow: #ffd500;
-  --blue: #0a4fd0;
-  --red: #e0162b;
-  --rule: #cfcfcf;
+  --ink: #253122;
+  --soft: #55604f;
+  --yellow: #f5ecc2;
+  --blue: #437742;
+  --red: #f48067;
+  --rule: #c9cfc4;
   color-scheme: light;
 }
 * {
@@ -43,7 +43,7 @@ input {
   color: inherit;
 }
 :focus-visible {
-  outline: 3px solid #6a2bd9;
+  outline: 3px solid #a63a22;
   outline-offset: 2px;
 }
 .cover {
@@ -182,7 +182,7 @@ select {
   color: var(--soft);
 }
 #mine .wrong {
-  background: #fdecee;
+  background: #fde8e2;
 }
 .choose {
   display: flex;
@@ -220,7 +220,7 @@ button:hover:not(:disabled) {
 }
 button:disabled {
   color: var(--soft);
-  border-color: #a8a8a8;
+  border-color: #8b9484;
   cursor: default;
 }
 .after,
@@ -310,7 +310,7 @@ thead th + th {
   padding-left: 10px;
 }
 td.miss {
-  background: #fdecee;
+  background: #fde8e2;
   box-shadow: inset 0 -3px var(--red);
 }
 td.star {
@@ -318,7 +318,7 @@ td.star {
   padding-left: 10px;
 }
 td.none {
-  background: #f1f1f1;
+  background: #edefe8;
 }
 #pairs td {
   padding-left: 10px;
@@ -372,7 +372,7 @@ footer a {
   color: #fff;
 }
 #books li:nth-child(5) {
-  background: #e4e4e4;
+  background: #edefe8;
 }
 #books li:nth-child(2) em {
   background: var(--yellow);
@@ -424,4 +424,17 @@ footer a {
     display: block;
     width: 100%;
   }
+}
+.cover {
+  background: #a5c8d1;
+}
+#books li:nth-child(3) {
+  color: var(--ink);
+}
+#books li:nth-child(4) em {
+  color: var(--ink);
+}
+.dial strong,
+#answers .red {
+  color: #a63a22;
 }
