@@ -13,6 +13,10 @@
 <script defer blocking="render" src="data/results.js"></script>
 <script defer blocking="render" src="src/stats.js"></script>
 <script defer blocking="render" src="src/app.js"></script>
+<!-- The dock, search and notes shared by every project. The page works without them. -->
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } } html { view-transition-name: stage; }</style>
+<link rel="stylesheet" href="https://rbbtz.github.io/shell.css">
+<script type="module" src="https://rbbtz.github.io/shell.js"></script>
 </head>
 <body>
 <header class="cover"><p class="name">Answer Grader Check</p><h1 id="headline"></h1><p class="lede">Teams let automatic graders decide whether an AI assistant is ready to ship. Here the graders sit the exam, on answers already known to be right or wrong.</p>
